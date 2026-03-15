@@ -3,13 +3,14 @@ import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
+
 const firebaseConfig = {
-  apiKey: "AIzaSyC_C5_B_V_ehmBnyKbCFGZIudt-keNed4U",
-  authDomain: "dashboard-react-caea4.firebaseapp.com",
-  projectId: "dashboard-react-caea4",
-  storageBucket: "dashboard-react-caea4.firebasestorage.app",
-  messagingSenderId: "647855470544",
-  appId: "1:647855470544:web:82fea77299a2d323512bd5"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID
 };
 
 
