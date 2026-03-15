@@ -4,6 +4,7 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 
+console.log("Ma clé API :", import.meta.env.VITE_FIREBASE_API_KEY);
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
   authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
@@ -16,6 +17,6 @@ const firebaseConfig = {
 
 const app = initializeApp(firebaseConfig);
 // On le initialise pour le login,register
-export const auth = getAuth();
+export const auth = getAuth(app);
 // On le initialise pour la bd
 export const db = getFirestore(app);
